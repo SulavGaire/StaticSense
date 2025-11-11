@@ -39,41 +39,35 @@ For research collaboration or dataset access, please contact:
 ---
 ## 📄 Paper (PDF)
 
-<div style="max-width:900px;">
-    <iframe src="./StaticSense.pdf" width="100%" height="650" style="border:1px solid #ccc;">
-        Your browser does not support embedding PDFs. You can <a href="./StaticSense.pdf">download the PDF</a>.
-    </iframe>
-</div>
-
 [StaticSense — Full Paper (PDF)](./StaticSense.pdf)
 ### Figures
 
 <figure>
-    <img src="./paper/BeforeAfter.png" alt="Before/After example" style="width:100%; max-width:900px; max-height:500px; object-fit:contain;">
+    <img src="./paper/BeforeAfter.png" alt="Before/After example" style="width:100%; max-width:200px; max-height:100px; object-fit:contain;">
     <figcaption><em>Figure 1 — Before/After signal processing.</em></figcaption>
 </figure>
 
 <figure>
-    <img src="./paper/Datacollection.png" alt="Data collection and sensor placement" style="width:100%; max-width:900px; max-height:500px; object-fit:contain;">
+    <img src="./paper/Datacollection.png" alt="Data collection and sensor placement" style="width:100%; max-width:200px; max-height:100px; object-fit:contain;">
     <figcaption><em>Figure 2 — Data collection pipeline.</em></figcaption>
 </figure>
 
 <figure>
-    <img src="./paper/signalProcessing.png" alt="Signal processing and feature extraction pipeline" style="width:100%; max-width:900px; max-height:500px; object-fit:contain;">
+    <img src="./paper/signalProcessing.png" alt="Signal processing and feature extraction pipeline" style="width:100%; max-width:200px; max-height:100px; object-fit:contain;">
     <figcaption><em>Figure 3 — Signal processing and feature extraction pipeline.</em></figcaption>
 </figure>
 
 <figure>
-    <img src="./paper/outputs/train_val_accuracy.png" alt="Training and validation accuracy over epochs" style="width:100%; max-width:900px; max-height:500px; object-fit:contain;">
+    <img src="./paper/outputs/train_val_accuracy.png" alt="Training and validation accuracy over epochs" style="width:100%; max-width:200px; max-height:100px; object-fit:contain;">
     <figcaption><em>Figure 4 — Training and validation accuracy over epochs.</em></figcaption>
 </figure>
 
 <figure>
-    <img src="./paper/outputs/loss_curve.png" alt="Training loss curve" style="width:100%; max-width:900px; max-height:500px; object-fit:contain;">
+    <img src="./paper/outputs/loss_curve.png" alt="Training loss curve" style="width:100%; max-width:200px; max-height:100px; object-fit:contain;">
     <figcaption><em>Figure 5 — Training loss curve.</em></figcaption>
 </figure>
 
 <figure>
-    <img src="./eval_confusion_matrix.png" alt="Evaluation confusion matrix" style="width:100%; max-width:900px; max-height:500px; object-fit:contain;">
+    <img src="./eval_confusion_matrix.png" alt="Evaluation confusion matrix" style="width:100%; max-width:200px; max-height:100px; object-fit:contain;">
     <figcaption><em>Figure 6 — Evaluation confusion matrix.</em></figcaption>
 </figure>

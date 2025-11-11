@@ -1,4 +1,5 @@
 __pycache__/
 *.pyc
-*.pth
-outputs/
+# *.pth
+processed_images/
+raw_images/
