@@ -1,0 +1,12 @@
+cp -r E:\Bibek_Files\csi_image\dataset_box E:\Bibek_Files\sulav_files
+
+
+Accuracy: 0.9790
+Precision: 0.9793
+Recall: 0.9790
+F1 Score: 0.9790
+
+Accuracy: 0.9827
+Precision: 0.9828
+Recall: 0.9827
+F1 Score: 0.9827
