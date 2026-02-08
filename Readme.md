@@ -3,6 +3,8 @@
 This repository provides **supporting material** for the paper  
 **"StaticSense: Static Object Detection using Wi-Fi Channel State Information"**.
 
+Accepted at IEEE ICTP 2026 [StaticSense — Full Paper (PDF)](./StaticSense.pdf)
+
 ## 📁 Contents
 - `train.py` and `eval.py` — original training and evaluation scripts.
 - `data_sample/` — a small demo dataset of CSI data. 
